@@ -1,7 +1,7 @@
 this is the start of my Readme file
 
 Her eis what have been reviwed:
-1.  havecreated a locale repository with the command "git init"
+1. I have created a locale repository with the command "git init"
 2. after creating the locale repository, i have started a short code
 3. Once done i have staged this new code with the command "git add."
 4. Then i have added the code to my repository with the command "commit -m" + the comment
